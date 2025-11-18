@@ -1,0 +1,154 @@
+#body{
+    margin:0px;
+    padding:0px;     
+}
+
+main{
+    background-color: whitesmoke;
+}
+
+h1{
+    margin: 0px;
+    text-align: center;
+    display: flex; 
+    justify-content: center;
+
+}
+
+header{
+    background-color: #ad2a82;
+    color:white; 
+}
+
+#menu{
+    display:flex;
+    padding:10px;
+    gap: 50px;
+    justify-content: center;  
+}  
+
+.itensmenu{
+      color:white; 
+      text-decoration: none;
+      font-size: 20px;
+}
+
+#sobre{
+    display: flex;
+    flex-direction: column; 
+    padding: 20px; 
+}
+
+#biografia{
+     color: rgb(228, 227, 227);
+    border-radius: 20px;
+    text-align: center;       
+    max-width: 900px;
+    margin: 0 auto;    
+    padding: 20px; 
+    background-color: #ad2a82;  
+    font-size: 20px; 
+    
+}
+
+h2{
+    margin:0px;
+    padding: 15px;
+    text-align: center;
+}
+
+#projetos{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+ul{
+    color: rgb(228, 227, 227);
+    border-radius: 20px;
+    text-align: center;  
+    list-style-position: inside;     
+    max-width: 900px;
+    margin: 0 auto;    
+    padding: 20px; 
+    background-color: #ad2a82;  
+    font-size: 20px;   
+}
+
+#skills{ 
+    padding: 20px;   
+}
+
+table {
+   color: rgb(228, 227, 227);
+    border-radius: 20px;
+    text-align: center;
+    width: 100%;       
+    max-width: 500px; 
+    margin: 0 auto;    
+    padding: 20px; 
+    background-color: #ad2a82;   
+    border: 1px solid #ad2a82;
+}
+
+tr{
+    background-color: rgb(110, 24, 103);
+}
+
+.linha{ 
+    display: flex;
+    margin: 0px auto;
+    border-radius: 10px;
+    width: 200px;
+    height: 5px;
+    background-color: #ad2a82;
+    
+}
+
+.fotoperfil{
+    display: block; 
+    margin: 0 auto;    
+    border: 5px solid #ad2a82;
+    border-radius: 50%; 
+    margin-top: 15px; 
+}
+
+.foto{
+    border: 5px solid #ad2a82;
+    margin-left: 220px;
+}
+
+form{ 
+    color: rgb(228, 227, 227);
+    border-radius: 20px;
+    text-align: center;
+    width: 100%;       
+    max-width: 500px; 
+    margin: 0 auto;    
+    padding: 20px; 
+    background-color: #ad2a82;   
+}
+
+button{
+    color:  rgb(228, 227, 227);
+    width: 100px;
+    border: 1px solid ;
+    border-radius: 5px;
+    background-color: rgb(110, 24, 103);
+}
+
+button:hover{
+    background-color: white;
+    color: black;
+}
+    
+   
+
+footer{ 
+    margin-top: 20px;
+    padding: 5px;
+    text-align: center;
+    background-color: #ad2a82;
+    color: white;
+    font-size: 20px;
+}

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Meu Portifólio Pessoal</title>
+        <link rel ="stylesheet" href = "css/style.css"></head>
+<body id = "body">
+    <header id = "topo">
+        <h1>Maria Alice Cavalcante de Brito</h1>
+        
+        <nav id = "menu">
+            <a href="#sobre" class="itensmenu">Sobre Mim</a>
+            <a href="#projetos" class="itensmenu">Meus Projetos</a>
+            <a href="#skills" class="itensmenu">Habilidades</a>
+            <a href="#fotos" class="itensmenu">Galeria de Fotos</a>
+            <a href="#contato" class="itensmenu">Contato</a>
+        </nav>
+     </header>    
+
+    <main>
+        <figure>
+            <img src = "img/fotoperfil.png" width="200" height="200" class="fotoperfil"  alt="Foto de Maria Alice Cavalcante de Brito">
+        </figure>
+        <section id = "sobre">
+            <h2>Sobre Mim <div class="linha"></div> </h2>
+            <p id = "biografia"> 
+                Nasci no dia 15 de outubro de 2008, em Maranguape - CE. Tenho 17 anos e atualmente curso Informática no IFCE, Campus Maranguape. Venho de uma
+                família tradicionalmente católica, então fui criada "dentro da igreja". Motivada por esse fato, tomei a decisão de, desde 2023, fazer parte da 
+                Pastoral dos Coroinhas. Gosto de música, de jogar jogos online (League of Legends, Mobile Legends, etc.), de ler, de pintar as unhas, de animais 
+                (especialmente gatos e cachorros; tenho pavor de sapos) e de ficar com meus amigos e minha família. Apesar de estar cursando Informática, não 
+                tenho interesse na área e também não sei qual carreira vou seguir. No entanto, gosto bastante de fazer receitas, como bolos, pudins, brownies, lasanhas etc.
+                Este portfólio contém um pouco sobre mim, então aproveite a navegação! </p>
+        </section>
+
+        <section id = "projetos">
+            <h2>Meus Projetos  <div class="linha"></div> </h2>
+            <ul>
+                <li><b>Construtor de Conjuntos (2025.1) </b> <br>
+                    Projeto desenvolvido na matéria de Programação Estruturada. Tinha
+                    o objetivo de criar um programa em Python que permitia aos usuários criar, modificar e realizar operações
+                    básicas com conjuntos matemáticos.</li> <br>
+                <li><b>Agenda de Contatos (2025.1)</b> <br>
+                     Projeto desenvolvido na matéria de Programação Estruturada. Consistia 
+                    em uma agenda de contatos que permitia criar, ler, alterar e apagar os contatos. </li><br>
+                <li><b>Landing Page (2025.2) </b> <br>
+                    Projeto desenvolvido na matéria de Programação Estruturada.  Buscava criar uma landing page para promover
+                    um servidor do IFCE Campus Maranguape, aplicando conceitos de HTML e CSS.</li>
+            </ul>
+        </section>
+
+        <section id = "skills">
+            <h2>Habilidades <div class="linha"></div></h2>
+            <table border = 1 >
+                <tr>
+                    <th>Linguagens</th>
+                    <th>Nível de Conhecimento</th>
+                    <th>Tempo de Experiência</th>
+                </tr>
+                <tr>
+                    <td>Python</td>
+                    <td>Básico</td>
+                    <td>1 ano</td>
+                </tr>
+                <tr>
+                    <td>Java</td>
+                    <td>Básico</td>
+                    <td>6 meses</td>
+                </tr>
+                <tr>
+                    <td>HTML</td>
+                    <td>Básico</td>
+                    <td>6 meses</td>
+                </tr>
+                <tr>
+                    <td>CSS</td>
+                    <td>Básico</td>
+                    <td>6 meses</td>
+                </tr>
+            </table>
+        </section>
+
+         <section id = "fotos">
+            <h2>Galeria de Fotos  <div class="linha"></div></h2> 
+            <img src = "img/amgs.png" width="300" height="200" class="foto">
+            <img src = "img/familia.png" width="300" height="200" class="foto">
+            <img src = "img/ka.png" width="300" height="200" class="foto"> </br>
+            <img src = "img/coroinha.png" width="300" height="200" class="foto">
+            <img src = "img/unha.png" width="300" height="200" class="foto">
+            <img src = "img/bossanova.png" width="300" height="200" class="foto">
+        </section>
+
+        <section id="contato">
+            <h2>Contato <div class="linha"></div></h2>
+            <form>
+                <label for="nome">Nome:</label><br>
+                <input type="text" id="nome" name="nome" required><br><br>
+
+                <label for="email">E-mail:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="assunto">Assunto:</label><br>
+                <input type="text" id="assunto" name="assunto" required><br><br>
+
+                <label for="mensagem">Mensagem:</label><br>
+                <textarea id="mensagem" name="mensagem" rows="5" required></textarea><br><br>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+        </main>
+        <footer>
+                <p><b>Email para contato:</b> alice.cavalcante11@aluno.ifce.edu.br  </p> <br>
+        </footer>
+</body>
+</html>
